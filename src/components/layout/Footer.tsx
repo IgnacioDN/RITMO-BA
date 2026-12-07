@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { getEvents } from "@/lib/data";
 import { photoCredits } from "@/lib/photoCredits";
 
-const REPO_URL = "https://github.com/IgnacioDN/PULSO-BA";
+const REPO_URL = "https://github.com/IgnacioDN/RITMO-BA";
 const LINK_CLASS = "text-white/70 transition hover:text-white";
 
 export async function Footer() {

@@ -73,8 +73,8 @@ This one came from a real bug. A badly pasted environment variable once made the
 You need Node.js 20.9 or newer.
 
 ```bash
-git clone https://github.com/IgnacioDN/PULSO-BA.git
-cd PULSO-BA
+git clone https://github.com/IgnacioDN/RITMO-BA.git
+cd RITMO-BA
 npm install
 cp .env.example .env.local   # fill in what you have, all of it is optional
 npm run dev                  # http://localhost:3000

@@ -73,8 +73,8 @@ Esto salió de un bug real. Una variable de entorno mal pegada tiró abajo todo 
 Necesitás Node.js 20.9 o superior.
 
 ```bash
-git clone https://github.com/IgnacioDN/PULSO-BA.git
-cd PULSO-BA
+git clone https://github.com/IgnacioDN/RITMO-BA.git
+cd RITMO-BA
 npm install
 cp .env.example .env.local   # completá lo que tengas, todo es opcional
 npm run dev                  # http://localhost:3000
