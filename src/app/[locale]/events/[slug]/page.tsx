@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -23,6 +24,22 @@ export const dynamic = "force-dynamic";
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
 };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const event = await getEventBySlug(slug);
+  if (!event) return { title: "Evento no encontrado" };
+
+  const title = localize(event.title, locale);
+  const description = localize(event.description, locale);
+  const image = event.photo?.url;
+
+  return {
+    title,
+    description,
+    openGraph: { title, description, ...(image ? { images: [{ url: image, alt: title }] } : {}) },
+  };
+}
 
 const DT_CLASS = "text-xs font-semibold uppercase tracking-wide opacity-50";
 const MAP_CLASS = "h-72 w-full overflow-hidden rounded-2xl sm:h-80";

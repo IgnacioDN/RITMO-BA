@@ -15,9 +15,23 @@ const museoModerno = MuseoModerno({
   subsets: ["latin"],
 });
 
+const SITE_URL = "https://ritmo-ba.vercel.app";
+const SITE_DESCRIPTION = "La agenda viva de Buenos Aires: música, teatro, gastronomía y planes.";
+
 export const metadata: Metadata = {
-  title: "Ritmo BA",
-  description: "La agenda viva de Buenos Aires: música, teatro, gastronomía y planes.",
+  metadataBase: new URL(SITE_URL),
+  title: { default: "Ritmo BA", template: "%s | Ritmo BA" },
+  description: SITE_DESCRIPTION,
+  // Lo que se ve al compartir el link en LinkedIn, WhatsApp, etc.
+  openGraph: {
+    type: "website",
+    siteName: "Ritmo BA",
+    locale: "es_AR",
+    title: "Ritmo BA",
+    description: SITE_DESCRIPTION,
+    images: [{ url: "/hero/hero-1-obelisco.jpg", alt: "El Obelisco de Buenos Aires" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export function generateStaticParams() {

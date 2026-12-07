@@ -129,5 +129,11 @@
     "photos": "Fotos: {photographers} / Unsplash.",
     "author": "Ignacio Díaz Neila",
     "license": "Licencia MIT"
+  },
+  "NotFound": {
+    "title": "No encontramos esa página",
+    "text": "Puede que el evento ya no esté o que el link tenga un error.",
+    "back": "Volver al inicio",
+    "events": "Ver todos los eventos"
   }
 }
